@@ -1,0 +1,7 @@
+# dependencies
+node_modules/
+android/app/build/
+ios/
+.idea
+.bundle
+

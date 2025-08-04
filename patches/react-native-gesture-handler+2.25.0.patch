@@ -1,0 +1,358 @@
+diff --git a/node_modules/react-native-gesture-handler/android/build/generated/source/buildConfig/release/com/swmansion/gesturehandler/BuildConfig.java b/node_modules/react-native-gesture-handler/android/build/generated/source/buildConfig/release/com/swmansion/gesturehandler/BuildConfig.java
+new file mode 100644
+index 0000000..fa26a34
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/generated/source/buildConfig/release/com/swmansion/gesturehandler/BuildConfig.java
+@@ -0,0 +1,14 @@
++/**
++ * Automatically generated file. DO NOT MODIFY
++ */
++package com.swmansion.gesturehandler;
++
++public final class BuildConfig {
++  public static final boolean DEBUG = false;
++  public static final String LIBRARY_PACKAGE_NAME = "com.swmansion.gesturehandler";
++  public static final String BUILD_TYPE = "release";
++  // Field from default config.
++  public static final boolean IS_NEW_ARCHITECTURE_ENABLED = false;
++  // Field from default config.
++  public static final int REACT_NATIVE_MINOR_VERSION = 73;
++}
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/aapt_friendly_merged_manifests/release/aapt/AndroidManifest.xml b/node_modules/react-native-gesture-handler/android/build/intermediates/aapt_friendly_merged_manifests/release/aapt/AndroidManifest.xml
+new file mode 100644
+index 0000000..db2fc93
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/aapt_friendly_merged_manifests/release/aapt/AndroidManifest.xml
+@@ -0,0 +1,7 @@
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.swmansion.gesturehandler" >
++
++    <uses-sdk android:minSdkVersion="21" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/aapt_friendly_merged_manifests/release/aapt/output-metadata.json b/node_modules/react-native-gesture-handler/android/build/intermediates/aapt_friendly_merged_manifests/release/aapt/output-metadata.json
+new file mode 100644
+index 0000000..dd1befb
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/aapt_friendly_merged_manifests/release/aapt/output-metadata.json
+@@ -0,0 +1,18 @@
++{
++  "version": 3,
++  "artifactType": {
++    "type": "AAPT_FRIENDLY_MERGED_MANIFESTS",
++    "kind": "Directory"
++  },
++  "applicationId": "com.swmansion.gesturehandler",
++  "variantName": "release",
++  "elements": [
++    {
++      "type": "SINGLE",
++      "filters": [],
++      "attributes": [],
++      "outputFile": "AndroidManifest.xml"
++    }
++  ],
++  "elementType": "File"
++}
+\ No newline at end of file
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/aar_metadata/release/aar-metadata.properties b/node_modules/react-native-gesture-handler/android/build/intermediates/aar_metadata/release/aar-metadata.properties
+new file mode 100644
+index 0000000..776557e
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/aar_metadata/release/aar-metadata.properties
+@@ -0,0 +1,5 @@
++aarFormatVersion=1.0
++aarMetadataVersion=1.0
++minCompileSdk=1
++minCompileSdkExtension=0
++minAndroidGradlePluginVersion=1.0.0
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/annotation_processor_list/release/annotationProcessors.json b/node_modules/react-native-gesture-handler/android/build/intermediates/annotation_processor_list/release/annotationProcessors.json
+new file mode 100644
+index 0000000..9e26dfe
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/annotation_processor_list/release/annotationProcessors.json
+@@ -0,0 +1 @@
++{}
+\ No newline at end of file
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/compile_r_class_jar/release/R.jar b/node_modules/react-native-gesture-handler/android/build/intermediates/compile_r_class_jar/release/R.jar
+new file mode 100644
+index 0000000..82be33a
+Binary files /dev/null and b/node_modules/react-native-gesture-handler/android/build/intermediates/compile_r_class_jar/release/R.jar differ
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/compile_symbol_list/release/R.txt b/node_modules/react-native-gesture-handler/android/build/intermediates/compile_symbol_list/release/R.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/incremental/release/packageReleaseResources/compile-file-map.properties b/node_modules/react-native-gesture-handler/android/build/intermediates/incremental/release/packageReleaseResources/compile-file-map.properties
+new file mode 100644
+index 0000000..102da3d
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/incremental/release/packageReleaseResources/compile-file-map.properties
+@@ -0,0 +1 @@
++#Wed May 14 18:58:53 PKT 2025
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/incremental/release/packageReleaseResources/merger.xml b/node_modules/react-native-gesture-handler/android/build/intermediates/incremental/release/packageReleaseResources/merger.xml
+new file mode 100644
+index 0000000..a929a8e
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/incremental/release/packageReleaseResources/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="release$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/release/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="release" generated-set="release$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/release/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/build/generated/res/resValues/release"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/build/generated/res/resValues/release"/></dataSet><mergedItems/></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/local_only_symbol_list/release/R-def.txt b/node_modules/react-native-gesture-handler/android/build/intermediates/local_only_symbol_list/release/R-def.txt
+new file mode 100644
+index 0000000..78ac5b8
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/local_only_symbol_list/release/R-def.txt
+@@ -0,0 +1,2 @@
++R_DEF: Internal format may change without notice
++local
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/manifest_merge_blame_file/release/manifest-merger-blame-release-report.txt b/node_modules/react-native-gesture-handler/android/build/intermediates/manifest_merge_blame_file/release/manifest-merger-blame-release-report.txt
+new file mode 100644
+index 0000000..6be4893
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/manifest_merge_blame_file/release/manifest-merger-blame-release-report.txt
+@@ -0,0 +1,7 @@
++1<?xml version="1.0" encoding="utf-8"?>
++2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++3    package="com.swmansion.gesturehandler" >
++4
++5    <uses-sdk android:minSdkVersion="21" />
++6
++7</manifest>
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/merged_manifest/release/AndroidManifest.xml b/node_modules/react-native-gesture-handler/android/build/intermediates/merged_manifest/release/AndroidManifest.xml
+new file mode 100644
+index 0000000..db2fc93
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/merged_manifest/release/AndroidManifest.xml
+@@ -0,0 +1,7 @@
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.swmansion.gesturehandler" >
++
++    <uses-sdk android:minSdkVersion="21" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/navigation_json/release/navigation.json b/node_modules/react-native-gesture-handler/android/build/intermediates/navigation_json/release/navigation.json
+new file mode 100644
+index 0000000..0637a08
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/navigation_json/release/navigation.json
+@@ -0,0 +1 @@
++[]
+\ No newline at end of file
+diff --git a/node_modules/react-native-gesture-handler/android/build/intermediates/symbol_list_with_package_name/release/package-aware-r.txt b/node_modules/react-native-gesture-handler/android/build/intermediates/symbol_list_with_package_name/release/package-aware-r.txt
+new file mode 100644
+index 0000000..3bd36e7
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/intermediates/symbol_list_with_package_name/release/package-aware-r.txt
+@@ -0,0 +1 @@
++com.swmansion.gesturehandler
+diff --git a/node_modules/react-native-gesture-handler/android/build/kotlin/compileReleaseKotlin/cacheable/dirty-sources.txt b/node_modules/react-native-gesture-handler/android/build/kotlin/compileReleaseKotlin/cacheable/dirty-sources.txt
+new file mode 100644
+index 0000000..595eab3
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/kotlin/compileReleaseKotlin/cacheable/dirty-sources.txt
+@@ -0,0 +1,50 @@
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/LongPressGestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerRootInterface.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerRootView.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/DiagonalDirections.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/nosvg/src/main/java/com/swmansion/gesturehandler/RNSVGHitTester.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/OnTouchEventListener.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/GestureHandlerOrchestrator.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerStateChangeEvent.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/GestureHandlerInteractionController.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/NativeGestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/StylusData.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/TapGestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/GestureUtils.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/LongPressGestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/noreanimated/src/main/java/com/swmansion/gesturehandler/ReanimatedEventDispatcher.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/ManualGestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerInteractionManager.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/GestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/PanGestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/FlingGestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/GestureHandlerRegistry.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerTouchEvent.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/Vector.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNViewConfigurationHelper.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/GestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/ViewConfigurationHelper.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/HoverGestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/FlingGestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/NativeViewGestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/Extensions.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerRegistry.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/paper77/src/main/java/com/swmansion/gesturehandler/ReactContextExtensions.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/PointerEventsConfig.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/TapGestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerEnabledRootView.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/PanGestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerEvent.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/RotationGestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/packageDeprecated/src/main/java/com/swmansion/gesturehandler/RNGestureHandlerPackage.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/PinchGestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/RotationGestureDetector.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/HoverGestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/eventbuilders/RotationGestureHandlerEventDataBuilder.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerRootHelper.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/ManualGestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerModule.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/PinchGestureHandler.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/common/src/main/java/com/swmansion/common/GestureHandlerStateManager.kt
++/Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerRootViewManager.kt
+\ No newline at end of file
+diff --git a/node_modules/react-native-gesture-handler/android/build/kotlin/compileReleaseKotlin/local-state/build-history.bin b/node_modules/react-native-gesture-handler/android/build/kotlin/compileReleaseKotlin/local-state/build-history.bin
+new file mode 100644
+index 0000000..e92058f
+Binary files /dev/null and b/node_modules/react-native-gesture-handler/android/build/kotlin/compileReleaseKotlin/local-state/build-history.bin differ
+diff --git a/node_modules/react-native-gesture-handler/android/build/outputs/logs/manifest-merger-release-report.txt b/node_modules/react-native-gesture-handler/android/build/outputs/logs/manifest-merger-release-report.txt
+new file mode 100644
+index 0000000..0b1ef27
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/build/outputs/logs/manifest-merger-release-report.txt
+@@ -0,0 +1,17 @@
++-- Merging decision tree log ---
++manifest
++ADDED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml:1:1-2:42
++INJECTED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml:1:1-2:42
++	package
++		ADDED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml:2:1-39
++		INJECTED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml
++	xmlns:android
++		ADDED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml:1:11-69
++uses-sdk
++INJECTED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
++INJECTED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml
++INJECTED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml
++	android:targetSdkVersion
++		INJECTED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml
++	android:minSdkVersion
++		INJECTED from /Users/maacbookpro2019/PhpstormProjects/origins/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml
+diff --git a/node_modules/react-native-gesture-handler/android/packageDeprecated/src/main/java/com/swmansion/gesturehandler/RNGestureHandlerPackage.kt b/node_modules/react-native-gesture-handler/android/packageDeprecated/src/main/java/com/swmansion/gesturehandler/RNGestureHandlerPackage.kt
+index 5087989..c502c07 100644
+--- a/node_modules/react-native-gesture-handler/android/packageDeprecated/src/main/java/com/swmansion/gesturehandler/RNGestureHandlerPackage.kt
++++ b/node_modules/react-native-gesture-handler/android/packageDeprecated/src/main/java/com/swmansion/gesturehandler/RNGestureHandlerPackage.kt
+@@ -1,85 +1,34 @@
+ package com.swmansion.gesturehandler
+ 
+-import com.facebook.react.BaseReactPackage
+-import com.facebook.react.ViewManagerOnDemandReactPackage
+-import com.facebook.react.bridge.ModuleSpec
++import com.facebook.react.ReactPackage
++import com.facebook.react.ReactNativeHost
+ import com.facebook.react.bridge.NativeModule
+ import com.facebook.react.bridge.ReactApplicationContext
+-import com.facebook.react.module.annotations.ReactModule
+-import com.facebook.react.module.annotations.ReactModuleList
+-import com.facebook.react.module.model.ReactModuleInfo
+-import com.facebook.react.module.model.ReactModuleInfoProvider
+ import com.facebook.react.uimanager.ViewManager
+-import com.swmansion.gesturehandler.react.RNGestureHandlerButtonViewManager
+ import com.swmansion.gesturehandler.react.RNGestureHandlerModule
++import com.swmansion.gesturehandler.react.RNGestureHandlerButtonViewManager
+ import com.swmansion.gesturehandler.react.RNGestureHandlerRootViewManager
++import java.util.Arrays
+ 
+-@ReactModuleList(
+-  nativeModules = [
+-    RNGestureHandlerModule::class
+-  ]
+-)
+-class RNGestureHandlerPackage : BaseReactPackage(), ViewManagerOnDemandReactPackage {
+-  private val viewManagers: Map<String, ModuleSpec> by lazy {
+-    mapOf(
+-      RNGestureHandlerRootViewManager.REACT_CLASS to ModuleSpec.viewManagerSpec {
+-        RNGestureHandlerRootViewManager()
+-      },
+-      RNGestureHandlerButtonViewManager.REACT_CLASS to ModuleSpec.viewManagerSpec {
+-        RNGestureHandlerButtonViewManager()
+-      }
+-    )
+-  }
+-
+-  override fun createViewManagers(reactContext: ReactApplicationContext) =
+-    listOf<ViewManager<*, *>>(
+-      RNGestureHandlerRootViewManager(),
+-      RNGestureHandlerButtonViewManager()
+-    )
++class RNGestureHandlerPackage : ReactPackage {
++    private var reactNativeHost: ReactNativeHost? = null
+     
+-  override fun getViewManagerNames(reactContext: ReactApplicationContext?) =
+-    viewManagers.keys.toList()
++    constructor()
+     
+-  override fun getViewManagers(reactContext: ReactApplicationContext?): MutableList<ModuleSpec> =
+-    viewManagers.values.toMutableList()
+-
+-  override fun createViewManager(
+-    reactContext: ReactApplicationContext?,
+-    viewManagerName: String?
+-  ) = viewManagers[viewManagerName]?.provider?.get() as? ViewManager<*, *>
+-
+-  override fun getModule(name: String, reactContext: ReactApplicationContext): NativeModule? {
+-    return if (name == RNGestureHandlerModule.NAME) {
+-      RNGestureHandlerModule(reactContext)
+-    } else {
+-      null
++    constructor(reactNativeHost: ReactNativeHost) {
++        this.reactNativeHost = reactNativeHost
+     }
+-  }
+     
+-  override fun getReactModuleInfoProvider(): ReactModuleInfoProvider {
+-    try {
+-      val reactModuleInfoProviderClass =
+-        Class.forName("com.swmansion.gesturehandler.RNGestureHandlerPackage$\$ReactModuleInfoProvider")
+-      return reactModuleInfoProviderClass.getDeclaredConstructor().newInstance() as ReactModuleInfoProvider
+-    } catch (e: ClassNotFoundException) {
+-      return ReactModuleInfoProvider {
+-        val reactModule: ReactModule = RNGestureHandlerModule::class.java.getAnnotation(ReactModule::class.java)!!
++    override fun createNativeModules(reactContext: ReactApplicationContext): 
++List<NativeModule> {
++        return listOf(RNGestureHandlerModule(reactContext))
++    }
+     
+-        mutableMapOf(
+-          RNGestureHandlerModule.NAME to ReactModuleInfo(
+-            reactModule.name,
+-            RNGestureHandlerModule::class.java.name,
+-            reactModule.canOverrideExistingModule,
+-            reactModule.needsEagerInit,
+-            reactModule.isCxxModule,
+-            true
+-          )
++    override fun createViewManagers(reactContext: ReactApplicationContext): 
++List<ViewManager<*, *>> {
++        return listOf(
++            RNGestureHandlerButtonViewManager(),
++            RNGestureHandlerRootViewManager()
+         )
+-      }
+-    } catch (e: InstantiationException) {
+-      throw RuntimeException("No ReactModuleInfoProvider for RNGestureHandlerPackage$\$ReactModuleInfoProvider", e)
+-    } catch (e: IllegalAccessException) {
+-      throw RuntimeException("No ReactModuleInfoProvider for RNGestureHandlerPackage$\$ReactModuleInfoProvider", e)
+     }
+-  }
+ }
+diff --git a/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml b/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml
+index 94cbbcf..d951100 100644
+--- a/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml
++++ b/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml
+@@ -1 +1,2 @@
+-<manifest xmlns:android="http://schemas.android.com/apk/res/android" />
++<manifest xmlns:android="http://schemas.android.com/apk/res/android" 
++package="com.swmansion.gesturehandler" />
+diff --git a/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml.backup b/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml.backup
+new file mode 100644
+index 0000000..94cbbcf
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/src/main/AndroidManifest.xml.backup
+@@ -0,0 +1 @@
++<manifest xmlns:android="http://schemas.android.com/apk/res/android" />
